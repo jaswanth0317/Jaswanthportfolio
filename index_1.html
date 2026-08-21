@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaswanth Kumar Gujjala — Talent Acquisition & Marketing</title>
+<meta name="description" content="MBA graduate working across Talent Acquisition, Business Development, Content Strategy and EdTech. Portfolio of Gujjala Jaswanth Kumar.">
+<meta name="author" content="Gujjala Jaswanth Kumar">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jaswanth Kumar Gujjala — Talent Acquisition & Marketing">
+<meta property="og:description" content="MBA graduate working across Talent Acquisition, Business Development, Content Strategy and EdTech.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0a0b'/><text y='68' x='50' text-anchor='middle' font-size='54' font-family='Georgia,serif' fill='%23e0a458'>J</text></svg>">
+
+<style>
+:root{
+  --bg:#0a0a0b;
+  --bg-raised:#111113;
+  --bg-card:#141416;
+  --line:#232326;
+  --line-soft:#1a1a1d;
+  --text:#ecebe8;
+  --text-dim:#9d9b96;
+  --text-faint:#6d6b67;
+  --accent:#e0a458;
+  --accent-dim:#8a6534;
+  --radius:14px;
+  --maxw:1080px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:16px;
+  line-height:1.65;
+  font-weight:300;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+::selection{background:var(--accent);color:#0a0a0b}
+
+/* ambient glow */
+body::before{
+  content:'';
+  position:fixed;
+  top:-350px;left:50%;
+  transform:translateX(-50%);
+  width:900px;height:700px;
+  background:radial-gradient(ellipse at center, rgba(224,164,88,.10), transparent 65%);
+  pointer-events:none;z-index:0;
+}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;position:relative;z-index:1}
+
+/* ---------- NAV ---------- */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(10,10,11,.72);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s ease, background .3s ease;
+}
+nav.scrolled{border-bottom-color:var(--line-soft)}
+.nav-inner{
+  max-width:var(--maxw);margin:0 auto;padding:16px 28px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.brand{
+  font-family:'Instrument Serif',Georgia,serif;
+  font-size:1.28rem;letter-spacing:.01em;color:var(--text);
+  text-decoration:none;white-space:nowrap;
+}
+.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:30px;list-style:none;align-items:center}
+.nav-links a{
+  color:var(--text-dim);text-decoration:none;font-size:.83rem;
+  letter-spacing:.06em;text-transform:uppercase;font-weight:400;
+  transition:color .22s ease;position:relative;padding:4px 0;
+}
+.nav-links a::after{
+  content:'';position:absolute;left:0;bottom:0;height:1px;width:0;
+  background:var(--accent);transition:width .28s ease;
+}
+.nav-links a:hover,.nav-links a.active{color:var(--text)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+
+.menu-btn{
+  display:none;background:none;border:none;cursor:pointer;
+  width:34px;height:34px;position:relative;
+}
+.menu-btn span{
+  display:block;height:1.5px;width:22px;background:var(--text);
+  position:absolute;left:6px;transition:.3s ease;
+}
+.menu-btn span:nth-child(1){top:12px}
+.menu-btn span:nth-child(2){top:19px}
+.menu-btn.open span:nth-child(1){top:16px;transform:rotate(45deg)}
+.menu-btn.open span:nth-child(2){top:16px;transform:rotate(-45deg)}
+
+/* ---------- HERO ---------- */
+header{
+  min-height:100svh;display:flex;align-items:center;
+  padding:120px 0 80px;position:relative;
+}
+.eyebrow{
+  font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:26px;font-weight:500;
+  display:flex;align-items:center;gap:12px;
+}
+.eyebrow::before{content:'';width:34px;height:1px;background:var(--accent-dim)}
+h1{
+  font-family:'Instrument Serif',Georgia,serif;
+  font-weight:400;
+  font-size:clamp(2.9rem,8.2vw,5.4rem);
+  line-height:1.02;letter-spacing:-.015em;
+  margin-bottom:26px;
+}
+h1 em{font-style:italic;color:var(--accent)}
+.hero-role{
+  font-size:clamp(1rem,2.3vw,1.22rem);
+  color:var(--text-dim);max-width:640px;margin-bottom:18px;line-height:1.7;
+}
+.hero-role strong{color:var(--text);font-weight:500}
+.hero-loc{
+  font-size:.86rem;color:var(--text-faint);letter-spacing:.05em;
+  margin-bottom:40px;display:flex;align-items:flex-start;gap:9px;
+}
+.dot{flex:0 0 6px;width:6px;height:6px;margin-top:.55em;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80}
+
+.btn-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 24px;border-radius:100px;
+  font-size:.88rem;font-weight:500;letter-spacing:.02em;
+  text-decoration:none;transition:all .25s ease;border:1px solid var(--line);
+}
+.btn-primary{background:var(--accent);color:#0a0a0b;border-color:var(--accent)}
+.btn-primary:hover{background:#eeb972;transform:translateY(-2px);box-shadow:0 8px 24px rgba(224,164,88,.22)}
+.btn-ghost{background:transparent;color:var(--text-dim)}
+.btn-ghost:hover{color:var(--text);border-color:var(--text-faint);transform:translateY(-2px)}
+.btn svg{width:15px;height:15px;stroke-width:1.7}
+
+.scroll-hint{
+  position:absolute;bottom:34px;left:50%;transform:translateX(-50%);
+  font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text-faint);
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+}
+.scroll-hint i{
+  display:block;width:1px;height:30px;
+  background:linear-gradient(to bottom,var(--text-faint),transparent);
+  animation:drop 2s ease-in-out infinite;
+}
+@keyframes drop{0%,100%{opacity:.25;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+
+/* ---------- SECTIONS ---------- */
+section{padding:90px 0;position:relative}
+.sec-head{margin-bottom:52px}
+.sec-num{
+  font-size:.74rem;letter-spacing:.2em;color:var(--accent);
+  font-weight:500;margin-bottom:12px;display:block;
+}
+h2{
+  font-family:'Instrument Serif',Georgia,serif;
+  font-weight:400;font-size:clamp(1.9rem,4.4vw,2.9rem);
+  line-height:1.15;letter-spacing:-.01em;
+}
+.sec-sub{color:var(--text-dim);margin-top:12px;max-width:560px;font-size:.97rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:start}
+.about-text p{color:var(--text-dim);margin-bottom:20px;font-size:1.03rem;line-height:1.8}
+.about-text p:last-child{margin-bottom:0}
+.about-text strong{color:var(--text);font-weight:500}
+.facts{display:flex;flex-direction:column;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.fact{background:var(--bg-card);padding:20px 24px}
+.fact dt{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);margin-bottom:6px}
+.fact dd{font-size:.95rem;color:var(--text);font-weight:400}
+
+/* skills */
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:18px}
+.skill-card{
+  background:var(--bg-card);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:28px 26px;
+  transition:border-color .3s ease,transform .3s ease;
+}
+.skill-card:hover{border-color:var(--line);transform:translateY(-3px)}
+.skill-card h3{
+  font-size:.79rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:600;margin-bottom:18px;
+}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  font-size:.82rem;color:var(--text-dim);
+  border:1px solid var(--line);border-radius:100px;
+  padding:5px 13px;transition:all .22s ease;font-weight:300;
+}
+.skill-card:hover .tag{color:var(--text);border-color:#2e2e32}
+
+/* timeline */
+.tl{position:relative;padding-left:30px}
+.tl::before{
+  content:'';position:absolute;left:5px;top:8px;bottom:8px;width:1px;
+  background:linear-gradient(to bottom,var(--line),var(--line-soft));
+}
+.tl-item{position:relative;padding-bottom:48px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:'';position:absolute;left:-30px;top:8px;
+  width:11px;height:11px;border-radius:50%;
+  background:var(--bg);border:1.5px solid var(--line);
+  transition:border-color .3s ease,background .3s ease;
+}
+.tl-item:hover::before{border-color:var(--accent);background:var(--accent)}
+.tl-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
+.tl-role{font-size:1.13rem;font-weight:500;color:var(--text)}
+.tl-date{
+  font-size:.76rem;letter-spacing:.1em;color:var(--text-faint);
+  white-space:nowrap;border:1px solid var(--line-soft);
+  padding:3px 11px;border-radius:100px;
+}
+.tl-org{color:var(--accent);font-size:.93rem;margin-bottom:16px;font-weight:400}
+.tl-org .sep{color:var(--text-faint);margin:0 8px}
+.tl-org .place{color:var(--text-faint)}
+.tl-list{list-style:none}
+.tl-list li{
+  color:var(--text-dim);font-size:.95rem;line-height:1.72;
+  padding-left:20px;position:relative;margin-bottom:9px;
+}
+.tl-list li::before{
+  content:'';position:absolute;left:0;top:11px;
+  width:6px;height:1px;background:var(--accent-dim);
+}
+
+/* two-col cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:18px}
+.card{
+  background:var(--bg-card);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:28px 26px;
+  transition:border-color .3s ease,transform .3s ease;
+}
+.card:hover{border-color:var(--line);transform:translateY(-3px)}
+.card-label{
+  font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:12px;font-weight:600;
+}
+.card h3{font-size:1.05rem;font-weight:500;margin-bottom:10px;line-height:1.45}
+.card p{color:var(--text-dim);font-size:.93rem;line-height:1.72}
+.card .meta{
+  color:var(--text-faint);font-size:.8rem;margin-top:16px;
+  padding-top:14px;border-top:1px solid var(--line-soft);
+}
+
+/* certs */
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.cert{background:var(--bg-card);padding:24px;transition:background .25s ease}
+.cert:hover{background:var(--bg-raised)}
+.cert h4{font-size:.98rem;font-weight:500;margin-bottom:5px}
+.cert span{font-size:.8rem;color:var(--text-faint)}
+
+/* contact */
+#contact{padding-bottom:70px}
+.contact-box{
+  border:1px solid var(--line-soft);border-radius:20px;
+  padding:56px 44px;text-align:center;
+  background:linear-gradient(180deg,var(--bg-card),var(--bg));
+}
+.contact-box h2{margin-bottom:16px}
+.contact-box p{color:var(--text-dim);max-width:460px;margin:0 auto 34px;font-size:1rem}
+.contact-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+footer{
+  border-top:1px solid var(--line-soft);padding:30px 0;
+  display:flex;justify-content:space-between;align-items:center;
+  gap:16px;flex-wrap:wrap;
+  font-size:.82rem;color:var(--text-faint);
+}
+footer a{color:var(--text-dim);text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--accent)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:860px){
+  .about-grid{grid-template-columns:1fr;gap:36px}
+}
+@media(max-width:720px){
+  .wrap{padding:0 20px}
+  .nav-inner{padding:14px 20px}
+  .menu-btn{display:block}
+  .nav-links{
+    position:fixed;top:62px;left:0;right:0;
+    background:rgba(10,10,11,.97);
+    backdrop-filter:blur(16px);
+    flex-direction:column;align-items:flex-start;
+    gap:0;padding:0 20px;
+    max-height:0;overflow:hidden;
+    border-bottom:1px solid transparent;
+    transition:max-height .35s ease,padding .35s ease,border-color .35s;
+  }
+  .nav-links.open{max-height:320px;padding:10px 20px 22px;border-bottom-color:var(--line-soft)}
+  .nav-links li{width:100%}
+  .nav-links a{display:block;padding:13px 0;font-size:.9rem;width:100%}
+  .nav-links a::after{display:none}
+  section{padding:70px 0}
+  .sec-head{margin-bottom:38px}
+  header{padding:110px 0 70px}
+  .btn{padding:11px 20px;font-size:.84rem}
+  .contact-box{padding:40px 24px}
+  .scroll-hint{display:none}
+  .tl-date{font-size:.72rem}
+  footer{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">Jaswanth<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header id="top">
+  <div class="wrap">
+    <div class="eyebrow">Talent Acquisition &nbsp;·&nbsp; Marketing &nbsp;·&nbsp; EdTech</div>
+    <h1>Gujjala<br>Jaswanth <em>Kumar</em></h1>
+    <p class="hero-role">
+      MBA in <strong>Marketing &amp; Human Resources</strong>. I connect students, recruiters and
+      institutions — through <strong>talent acquisition</strong>, <strong>content strategy</strong>
+      and <strong>business development</strong> that actually moves people to act.
+    </p>
+    <p class="hero-loc"><span class="dot"></span> Vijayawada, Andhra Pradesh · Open to opportunities</p>
+    <div class="btn-row">
+      <a href="mailto:jaswanth0317@gmail.com" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        Get in touch
+      </a>
+      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" rel="noopener" class="btn btn-ghost">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-11h4v1.5"/><circle cx="4" cy="4" r="2"/><path d="M2 9h4v12H2z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://www.instagram.com/jaswanth_speaks" target="_blank" rel="noopener" class="btn btn-ghost">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        @jaswanth_speaks
+      </a>
+    </div>
+  </div>
+  <div class="scroll-hint"><i></i>Scroll</div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">01 — About</span>
+      <h2>People, positioning<br>and the space between.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm an <strong>MBA graduate</strong> with hands-on experience across Talent Acquisition,
+          Business Development, Content Strategy, Digital Marketing and student-focused EdTech
+          initiatives — the kind of work that sits right where hiring, teaching and marketing overlap.
+        </p>
+        <p>
+          Day to day that has meant sourcing and screening candidates, coordinating interviews,
+          building campaigns that reach students where they already are, and walking into colleges to
+          talk with faculty, TPOs and management about employability. I've worked the recruiter side
+          and the student side of the same conversation.
+        </p>
+        <p>
+          Alongside that I run an <strong>educational social presence</strong> on communication skills,
+          English speaking and interview preparation — writing the frameworks, filming the content and
+          building the digital learning products that go with it.
+        </p>
+      </div>
+      <dl class="facts reveal">
+        <div class="fact"><dt>Education</dt><dd>MBA — Marketing &amp; HR</dd></div>
+        <div class="fact"><dt>Focus areas</dt><dd>Talent Acquisition · Content Strategy · Business Development</dd></div>
+        <div class="fact"><dt>Based in</dt><dd>Vijayawada, Andhra Pradesh, India</dd></div>
+        <div class="fact"><dt>Languages</dt><dd>Telugu · English · Hindi</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERTISE ================= -->
+<section id="expertise">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">02 — Expertise</span>
+      <h2>What I bring to the table</h2>
+      <p class="sec-sub">Four areas I work in, and the specific things I do inside each.</p>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-card reveal">
+        <h3>Talent Acquisition</h3>
+        <div class="tags">
+          <span class="tag">Candidate Sourcing</span><span class="tag">Screening</span>
+          <span class="tag">Interview Coordination</span><span class="tag">Recruitment Follow-up</span>
+          <span class="tag">Candidate Database</span><span class="tag">Stakeholder Management</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3>Marketing &amp; Content</h3>
+        <div class="tags">
+          <span class="tag">Content Strategy</span><span class="tag">Digital Marketing</span>
+          <span class="tag">Social Media Marketing</span><span class="tag">Short-form Video</span>
+          <span class="tag">Personal Branding</span><span class="tag">Campaign Planning</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3>Business Development</h3>
+        <div class="tags">
+          <span class="tag">Lead Generation</span><span class="tag">College Outreach</span>
+          <span class="tag">Industry–Academia Relations</span><span class="tag">Client Communication</span>
+          <span class="tag">Persuasion</span><span class="tag">Negotiation</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3>Student &amp; Career Services</h3>
+        <div class="tags">
+          <span class="tag">Career Counselling</span><span class="tag">Student Engagement</span>
+          <span class="tag">Interview Preparation</span><span class="tag">Communication Training</span>
+          <span class="tag">Workshops &amp; Seminars</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3>Tools</h3>
+        <div class="tags">
+          <span class="tag">MS Excel</span><span class="tag">PowerPoint</span>
+          <span class="tag">MS Word</span><span class="tag">Power BI</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3>Languages</h3>
+        <div class="tags">
+          <span class="tag">Telugu — Native</span><span class="tag">English — Fluent</span>
+          <span class="tag">Hindi — Conversational</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">03 — Experience</span>
+      <h2>Where I've worked</h2>
+    </div>
+    <div class="tl">
+
+      <div class="tl-item reveal">
+        <div class="tl-top">
+          <span class="tl-role">Marketing / Content Strategy / Business Development</span>
+          <span class="tl-date">2025 — Present</span>
+        </div>
+        <div class="tl-org">Sennova Innovations Pvt. Ltd.<span class="sep">·</span><span class="place">Hyderabad</span></div>
+        <ul class="tl-list">
+          <li>Developed student-focused marketing and content strategies covering career development, employability, internships, technical training and industry-readiness programs.</li>
+          <li>Planned and executed social media content strategies — reels, educational posts, student campaigns and collaboration-driven content.</li>
+          <li>Supported college outreach and industry–academia engagement with students, faculty, Training &amp; Placement Officers and college management.</li>
+          <li>Contributed to lead-generation strategies for academic counselling, internships, courses and career programs through digital research and direct outreach.</li>
+          <li>Built seminar, workshop, internship and placement-oriented communication for college audiences.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-top">
+          <span class="tl-role">HR Intern — Talent Acquisition Coordinator</span>
+          <span class="tl-date">2024 — 2025</span>
+        </div>
+        <div class="tl-org">Datavalley IT Solutions<span class="sep">·</span><span class="place">Vijayawada</span></div>
+        <ul class="tl-list">
+          <li>Supported end-to-end recruitment: candidate sourcing, screening, coordination, interview scheduling and follow-up.</li>
+          <li>Coordinated between candidates and internal stakeholders to keep communication timely and interviews moving.</li>
+          <li>Identified suitable candidates for technical and non-technical roles through online sourcing and database management.</li>
+          <li>Maintained recruitment records and supported day-to-day Talent Acquisition operations.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-top">
+          <span class="tl-role">Trainee</span>
+          <span class="tl-date">2022 — 2023</span>
+        </div>
+        <div class="tl-org">The Park Hotel<span class="sep">·</span><span class="place">Visakhapatnam</span></div>
+        <ul class="tl-list">
+          <li>Practical exposure to professional operations, customer service, teamwork and service management.</li>
+          <li>Worked in a structured hospitality environment demanding coordination, discipline and operational responsibility.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">04 — Projects &amp; Initiatives</span>
+      <h2>Things I've researched<br>and built</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card reveal">
+        <div class="card-label">MBA Project</div>
+        <h3>Awareness Evaluation of Government Health, Education &amp; Insurance Schemes</h3>
+        <p>A survey-based study measuring public awareness of selected government schemes, analysing responses to identify where the awareness gaps actually sit and who they affect.</p>
+        <div class="meta">Primary research · Survey design · Data analysis</div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-label">Academic Project</div>
+        <h3>The Role of Digital Marketing in Political Campaigns</h3>
+        <p>An examination of how digital platforms, online communication and social media strategy shape modern political campaigning and voter engagement.</p>
+        <div class="meta">Digital strategy · Media analysis</div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-label">Ongoing Initiative</div>
+        <h3>Educational Social Media Presence — @jaswanth_speaks</h3>
+        <p>Built and manage an educational presence focused on communication skills, English speaking, interview preparation and career development for students and freshers.</p>
+        <div class="meta">Content creation · Audience engagement · Personal branding</div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-label">Digital Products</div>
+        <h3>Communication Workbooks &amp; Learning Resources</h3>
+        <p>Created and promoted digital learning products — speaking frameworks, practical exercises and workbooks aimed at improving English speaking and workplace communication.</p>
+        <div class="meta">Product creation · Instructional design · Lead generation</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">05 — Education</span>
+      <h2>Academic background</h2>
+    </div>
+    <div class="tl" style="margin-bottom:60px">
+      <div class="tl-item reveal">
+        <div class="tl-top">
+          <span class="tl-role">Master of Business Administration — Marketing &amp; Human Resources</span>
+          <span class="tl-date">2023 — 2025</span>
+        </div>
+        <div class="tl-org">Andhra Loyola College<span class="sep">·</span><span class="place">Vijayawada</span></div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-top">
+          <span class="tl-role">Bachelor of Hotel Management</span>
+          <span class="tl-date">2020 — 2023</span>
+        </div>
+        <div class="tl-org">Krishna Teja College of Hotel Management<span class="sep">·</span><span class="place">Tirupati</span></div>
+        <ul class="tl-list"><li>CGPA: 7.4 / 10</li></ul>
+      </div>
+    </div>
+
+    <div class="sec-head reveal" style="margin-bottom:28px">
+      <h2 style="font-size:clamp(1.4rem,3vw,1.8rem)">Certifications</h2>
+    </div>
+    <div class="cert-grid reveal">
+      <div class="cert"><h4>Digital Marketing</h4><span>Udemy</span></div>
+      <div class="cert"><h4>Power BI</h4><span>Udemy</span></div>
+      <div class="cert"><h4>BFSI Course</h4><span>Bajaj Finserv</span></div>
+      <div class="cert"><h4>NISM Participation</h4><span>NISM</span></div>
+      <div class="cert"><h4>Soft Skills</h4><span>NPTEL</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <span class="sec-num">06 — Contact</span>
+      <h2>Let's talk.</h2>
+      <p>Hiring, collaborating, or just want to compare notes on recruitment and content? My inbox is open.</p>
+      <div class="contact-links">
+        <a href="mailto:jaswanth0317@gmail.com" class="btn btn-primary">jaswanth0317@gmail.com</a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        <a href="https://www.instagram.com/jaswanth_speaks" target="_blank" rel="noopener" class="btn btn-ghost">Instagram</a>
+      </div>
+    </div>
+    <footer>
+      <span>© <span id="yr">2026</span> Gujjala Jaswanth Kumar</span>
+      <span>Vijayawada, India · <a href="mailto:jaswanth0317@gmail.com">jaswanth0317@gmail.com</a></span>
+    </footer>
+  </div>
+</section>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* nav border on scroll */
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
+onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+/* mobile menu */
+const btn = document.getElementById('menuBtn');
+const links = document.getElementById('navLinks');
+btn.addEventListener('click', () => {
+  const open = links.classList.toggle('open');
+  btn.classList.toggle('open', open);
+  btn.setAttribute('aria-expanded', open);
+});
+links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  links.classList.remove('open'); btn.classList.remove('open');
+  btn.setAttribute('aria-expanded','false');
+}));
+
+/* scroll reveal */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      e.target.style.transitionDelay = Math.min(i * 60, 240) + 'ms';
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* active nav link */
+const sections = [...document.querySelectorAll('section[id]')];
+const navA = [...document.querySelectorAll('.nav-links a')];
+const spy = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navA.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    }
+  });
+}, {rootMargin:'-45% 0px -50% 0px'});
+sections.forEach(s => spy.observe(s));
+</script>
+</body>
+</html>
